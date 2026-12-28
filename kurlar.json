@@ -1,14 +1,14 @@
 {
   "source": "TCMB",
   "tcmb": {
-    "tarih": "25.12.2026",
-    "bulten_no": "2026/244"
+    "tarih": "28.12.2026",
+    "bulten_no": "2026/245"
   },
-  "generated_at_utc": "2026-12-27T14:17:13Z",
+  "generated_at_utc": "2026-12-28T17:33:53Z",
   "rates": {
     "TRY": 1.0,
-    "USD": 51.6265,
-    "EUR": 55.255,
-    "GBP": 66.1696
+    "USD": 51.7279,
+    "EUR": 55.2549,
+    "GBP": 66.1497
   }
 }
